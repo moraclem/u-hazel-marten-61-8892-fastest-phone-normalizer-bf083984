@@ -1,8 +1,8 @@
 # Fastest Phone Normalizer — single-pass byte scan, precomputed code table
 
-[![make.fun bounty](https://img.shields.io/badge/make.fun-bounty-blue)](https://make.fun/c/u-hazel-marten-61-8892-fastest-phone-normalizer-bf083984)
+[![make.fun bounty](https://img.shields.io/badge/make.fun-bounty-blue)](https://make.fun/bounty/u-hazel-marten-61-8892-fastest-phone-normalizer-bf083984)
 
-Bounty: https://make.fun/c/u-hazel-marten-61-8892-fastest-phone-normalizer-bf083984
+Bounty: https://make.fun/bounty/u-hazel-marten-61-8892-fastest-phone-normalizer-bf083984
 
 Entry for the make.fun "Fastest Phone Normalizer" bounty: read messy
 international phone numbers (one per line) and write each as E.164
